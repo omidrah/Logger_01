@@ -1,9 +1,6 @@
-﻿using Logger.Core.Entities;
-using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
+﻿
+using ClosedXML.Excel;
+using Logger.Core.Entities;
 
 namespace Logger.Logging
 {
@@ -20,7 +17,7 @@ namespace Logger.Logging
         {
             Directory.CreateDirectory(basePath);
             var stamp = DateTime.Now.ToString("yyyyMMdd_HHmmss");
-            _path = Path.Combine(basePath, $"{fileNameStem}_{stamp}.xlsx");
+            _path = System.IO.Path.Combine(basePath, $"{fileNameStem}_{stamp}.xlsx");
             _ws = _wb.AddWorksheet("Log");
             _ws.Cell(_row, 1).Value = "HostTime";
             _ws.Cell(_row, 2).Value = "DeviceTicks";

@@ -919,6 +919,7 @@
         "type": "project",
         "framework": ".NETCoreApp,Version=v8.0",
         "dependencies": {
+          "ClosedXML": "0.105.0",
           "Logger.Core": "1.0.0",
           "System.Threading.Channels": "9.0.8"
         },
@@ -2375,7 +2376,6 @@
       "Avalonia.Fonts.Inter >= 11.3.4",
       "Avalonia.ReactiveUI >= 11.3.4",
       "Avalonia.Themes.Fluent >= 11.3.4",
-      "ClosedXML >= 0.105.0",
       "DynamicData >= 9.4.1",
       "LiveChartsCore.SkiaSharpView.Avalonia >= 2.0.0-rc5.4",
       "Logger.Core >= 1.0.0",
@@ -2464,10 +2464,6 @@
           "Avalonia.Themes.Fluent": {
             "target": "Package",
             "version": "[11.3.4, )"
-          },
-          "ClosedXML": {
-            "target": "Package",
-            "version": "[0.105.0, )"
           },
           "DynamicData": {
             "target": "Package",

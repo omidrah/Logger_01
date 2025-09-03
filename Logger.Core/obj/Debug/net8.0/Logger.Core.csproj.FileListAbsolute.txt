@@ -9,3 +9,4 @@ D:\Omid\tmp\LoggerSuite\Logger.Core\obj\Debug\net8.0\Logger.Core.dll
 D:\Omid\tmp\LoggerSuite\Logger.Core\obj\Debug\net8.0\refint\Logger.Core.dll
 D:\Omid\tmp\LoggerSuite\Logger.Core\obj\Debug\net8.0\Logger.Core.pdb
 D:\Omid\tmp\LoggerSuite\Logger.Core\obj\Debug\net8.0\ref\Logger.Core.dll
+D:\Omid\tmp\LoggerSuite\Logger.Core\obj\Debug\net8.0\Logger.Core.sourcelink.json

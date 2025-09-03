@@ -13,3 +13,4 @@ D:\Omid\tmp\LoggerSuite\Logger.Logging\bin\Debug\net8.0\Logger.Core.dll
 D:\Omid\tmp\LoggerSuite\Logger.Logging\bin\Debug\net8.0\Logger.Core.pdb
 D:\Omid\tmp\LoggerSuite\Logger.Logging\obj\Debug\net8.0\Logger.Logging.csproj.AssemblyReference.cache
 D:\Omid\tmp\LoggerSuite\Logger.Logging\obj\Debug\net8.0\Logger.L.296573FF.Up2Date
+D:\Omid\tmp\LoggerSuite\Logger.Logging\obj\Debug\net8.0\Logger.Logging.sourcelink.json

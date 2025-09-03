@@ -1,4 +1,5 @@
 ﻿using Avalonia.Media;
+using Logger.App.Services;
 using Logger.Core.Entities;
 using Logger.Logging;
 using ReactiveUI;
@@ -103,11 +104,11 @@ namespace Logger.App.ViewModels
                });
 
             StartCmd = ReactiveCommand.Create(writerMgr.Start);
-            StopCmd = ReactiveCommand.Create(writerMgr.Stop, writerMgr.WhenCanStop);
+            StopCmd = ReactiveCommand.Create(writerMgr.Stop, writerMgr.CanStopObservable);
             NewFileCmd = ReactiveCommand.Create(writerMgr.NewFile);
 
-            SetErrorModeOff = ReactiveCommand.Create(() => _mode = ErrorDisplayMode.Off);
-            SetErrorModeLive = ReactiveCommand.Create(() => _mode = ErrorDisplayMode.Live);
+            SetErrorModeOff = ReactiveCommand.Create(() => { _mode = ErrorDisplayMode.Off; });
+            SetErrorModeLive = ReactiveCommand.Create(() => { _mode = ErrorDisplayMode.Live; });
             SetErrorModeSticky = ReactiveCommand.Create(() => { _mode = ErrorDisplayMode.Sticky; foreach (var t in Tiles) t.ResetSticky(); });
 
             _canStop = writerMgr.CanStopObservable.ToProperty(this, x => x.CanStop);

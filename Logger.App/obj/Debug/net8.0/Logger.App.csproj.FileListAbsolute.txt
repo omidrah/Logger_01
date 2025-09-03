@@ -97,3 +97,4 @@ D:\Omid\tmp\LoggerSuite\Logger.App\bin\Debug\net8.0\LiveChartsCore.dll
 D:\Omid\tmp\LoggerSuite\Logger.App\bin\Debug\net8.0\LiveChartsCore.SkiaSharpView.dll
 D:\Omid\tmp\LoggerSuite\Logger.App\bin\Debug\net8.0\LiveChartsCore.SkiaSharpView.Avalonia.dll
 D:\Omid\tmp\LoggerSuite\Logger.App\bin\Debug\net8.0\SkiaSharp.HarfBuzz.dll
+D:\Omid\tmp\LoggerSuite\Logger.App\obj\Debug\net8.0\Logger.App.sourcelink.json

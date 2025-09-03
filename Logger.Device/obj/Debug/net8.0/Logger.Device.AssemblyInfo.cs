@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Logger.Device")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+89901c1b20ce72fb7624268a53bcf96fbf5013d1")]
 [assembly: System.Reflection.AssemblyProductAttribute("Logger.Device")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Logger.Device")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
