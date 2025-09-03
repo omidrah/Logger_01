@@ -1,0 +1,11 @@
+D:\Omid\tmp\LoggerSuite\Logger.Core\bin\Debug\net8.0\Logger.Core.deps.json
+D:\Omid\tmp\LoggerSuite\Logger.Core\bin\Debug\net8.0\Logger.Core.dll
+D:\Omid\tmp\LoggerSuite\Logger.Core\bin\Debug\net8.0\Logger.Core.pdb
+D:\Omid\tmp\LoggerSuite\Logger.Core\obj\Debug\net8.0\Logger.Core.GeneratedMSBuildEditorConfig.editorconfig
+D:\Omid\tmp\LoggerSuite\Logger.Core\obj\Debug\net8.0\Logger.Core.AssemblyInfoInputs.cache
+D:\Omid\tmp\LoggerSuite\Logger.Core\obj\Debug\net8.0\Logger.Core.AssemblyInfo.cs
+D:\Omid\tmp\LoggerSuite\Logger.Core\obj\Debug\net8.0\Logger.Core.csproj.CoreCompileInputs.cache
+D:\Omid\tmp\LoggerSuite\Logger.Core\obj\Debug\net8.0\Logger.Core.dll
+D:\Omid\tmp\LoggerSuite\Logger.Core\obj\Debug\net8.0\refint\Logger.Core.dll
+D:\Omid\tmp\LoggerSuite\Logger.Core\obj\Debug\net8.0\Logger.Core.pdb
+D:\Omid\tmp\LoggerSuite\Logger.Core\obj\Debug\net8.0\ref\Logger.Core.dll

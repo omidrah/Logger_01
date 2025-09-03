@@ -1,0 +1,26 @@
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450"
+             x:Class="Logger.App.ReportPage"
+			 xmlns:lvc="using:LiveChartsCore.SkiaSharpView.Avalonia"
+			 >
+	<Grid RowDefinitions="Auto,*,Auto" Margin="12">
+		<StackPanel Orientation="Horizontal" Spacing="8">
+			<TextBlock Text="فایل:"/>
+			<ComboBox Items="{Binding AvailableFiles}" SelectedItem="{Binding SelectedFile}" Width="280"/>
+			<TextBlock Text="کانال:" Margin="12,0,0,0"/>
+			<ComboBox Items="{Binding Channels}" SelectedItem="{Binding SelectedChannel}" Width="120"/>
+			<Button Content="بارگذاری" Command="{Binding LoadCmd}"/>
+		</StackPanel>
+
+		<lvc:CartesianChart Grid.Row="1"
+							Series="{Binding Series}"
+							ZoomMode="X"
+							TooltipFindingStrategy="CompareOnlyX"
+							ZoomOnPinch="True" ZoomOnDoubleClick="True"/>
+
+		<DataGrid Grid.Row="2" Items="{Binding ErrorSpans}" Height="140" AutoGenerateColumns="True"/>
+	</Grid>
+</UserControl>

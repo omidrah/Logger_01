@@ -1,0 +1,60 @@
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450"
+             x:Class="Logger.App.SettingsPage">
+	<Grid ColumnDefinitions="*,2*" RowDefinitions="Auto,*">
+		<StackPanel Grid.Column="0" Margin="12" Spacing="8">
+			<ItemsControl Items="{Binding EditableChannels}">
+				<ItemsControl.ItemTemplate>
+					<DataTemplate>
+						<Grid ColumnDefinitions="Auto,*,Auto,Auto,Auto" Margin="0,4">
+							<CheckBox  IsChecked="{Binding Enabled}" Content="{Binding Id}" />
+							<TextBox   Grid.Column="1" Watermark="موقعیت" Text="{Binding LocationLabel}" />
+							<TextBox   Grid.Column="2" Width="80" Watermark="ولت" Text="{Binding SelectedVoltage}"/>
+							<TextBox   Grid.Column="3" Width="80" Watermark="% پایین" Text="{Binding LowerPct}"/>
+							<TextBox   Grid.Column="4" Width="80" Watermark="% بالا"   Text="{Binding UpperPct}"/>
+						</Grid>
+					</DataTemplate>
+				</ItemsControl.ItemTemplate>
+			</ItemsControl>
+
+			<StackPanel Orientation="Horizontal" Spacing="8" Margin="0,12,0,0">
+				<TextBlock Text="حالت خطا:" VerticalAlignment="Center"/>
+				<ComboBox SelectedItem="{Binding ErrorMode}" Items="{Binding ErrorModes}"/>
+			</StackPanel>
+
+			<StackPanel Orientation="Horizontal" Spacing="8" Margin="0,8,0,0">
+				<TextBlock Text="محل فایل لاگ:" VerticalAlignment="Center"/>
+				<TextBox Width="280" Text="{Binding LogFolder}"/>
+				<Button Content="..." Command="{Binding BrowseFolderCmd}"/>
+			</StackPanel>
+
+			<StackPanel Orientation="Horizontal" Spacing="8" Margin="0,8,0,0">
+				<TextBlock Text="پروفایل:" VerticalAlignment="Center"/>
+				<TextBox Width="180" Text="{Binding ProfileName}"/>
+				<Button Content="ذخیره پروفایل" Command="{Binding SaveProfileCmd}"/>
+				<Button Content="بارگذاری..."   Command="{Binding LoadProfileCmd}"/>
+			</StackPanel>
+
+			<StackPanel Orientation="Horizontal" Spacing="12" Margin="0,16,0,0">
+				<Button Content="ذخیره"  Command="{Binding SaveCmd}"/>
+				<Button Content="انصراف" Command="{Binding CancelCmd}"/>
+				<Button Content="تأیید"  Command="{Binding ConfirmCmd}"/>
+			</StackPanel>
+		</StackPanel>
+
+		<!-- پیش‌نمایش وضعیت اعلام خطای برخط -->
+		<Border Grid.Column="1" Margin="12" Padding="12">
+			<StackPanel Spacing="8">
+				<TextBlock Text="وضعیت اعلام خطای برخط"/>
+				<StackPanel Orientation="Horizontal" Spacing="8">
+					<Button Content="خاموش" Command="{Binding SetErrorModeOff}"/>
+					<Button Content="روشن"  Command="{Binding SetErrorModeLive}"/>
+					<Button Content="ایستا" Command="{Binding SetErrorModeSticky}"/>
+				</StackPanel>
+			</StackPanel>
+		</Border>
+	</Grid>
+</UserControl>

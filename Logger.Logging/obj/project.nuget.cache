@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "CFNGIi/W574=",
+  "success": true,
+  "projectFilePath": "D:\\Omid\\tmp\\LoggerSuite\\Logger.Logging\\Logger.Logging.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Radia\\.nuget\\packages\\system.threading.channels\\9.0.8\\system.threading.channels.9.0.8.nupkg.sha512"
+  ],
+  "logs": []
+}
